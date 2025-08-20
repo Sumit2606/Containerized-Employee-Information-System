@@ -5,7 +5,7 @@ export default function Navbar() {
     <div>
       <nav className="flex justify-between items-center mb-6">
         <NavLink to="/">
-          <img alt="MongoDB logo" className="h-10 inline" src="https://raw.githubusercontent.com/facebook/react/main/fixtures/dom/public/react-logo.svg
+          <img alt="React logo" className="h-10 inline" src="https://raw.githubusercontent.com/facebook/react/main/fixtures/dom/public/react-logo.svg
 "></img>
         </NavLink>
 
